@@ -1,0 +1,8 @@
+curl http://localhost:5000/isbn/1
+
+Output:
+{
+  "title": "Book One",
+  "author": "Author A",
+  "reviews": {}
+}

@@ -1,0 +1,12 @@
+curl http://localhost:5000/
+
+Output:
+{
+  "books": {
+    "1": {
+      "title": "Book One",
+      "author": "Author A",
+      "reviews": {}
+    }
+  }
+}
